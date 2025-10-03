@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>AURA – An AI Accessibility Tool</title>
+</head>
+<body>
+    <!-- Particle background container -->
+    
+    
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="logo">AURA</div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#demo">Demo</a></li>
+                <li><a href="#impact">Impact</a></li>
+                <li><a href="#roadmap">Roadmap</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <header class="hero" id="home">
+            <div class="hero-content">
+                <h1>AURA – Where Voice, Text, and Sign Come Together</h1>
+                <p class="hero-problem">Millions of disabled users struggle with existing assistants — TECH Assistant solves this with voice, text, and sign language.</p>
+                <p>Understands Voice, Text, and Sign Language to empower differently-abled users</p>
+                <a href="#demo" class="cta-button">Try Demo</a>
+            </div>
+            <div class="hero-image">
+                <img src="assets/WhatsApp GIF 2025-10-03 at 19.18.59.gif" alt="AI Assistant Illustration">
+            </div>
+        </header>
+
+        <!-- Core Features Section -->
+        <section class="features" id="features">
+            <h2>Core Features</h2>
+            <div class="feature-cards">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <h3>Voice Input → AI Reply</h3>
+                    <p>Speak naturally and receive AI responses in both voice and text formats.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comment-alt"></i>
+                    </div>
+                    <h3>Text Chat Mode</h3>
+                    <p>Type your queries and get instant text responses from our AI assistant.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-sign-language"></i>
+                    </div>
+                    <h3>Sign Language Recognition</h3>
+                    <p>Use sign language via webcam for seamless communication with our AI.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Demo Section -->
+        <section class="demo" id="demo">
+            <h2>Try It Yourself</h2>
+            <div class="demo-container">
+                <div class="chat-container">
+                    <div class="chat-messages" id="chat-messages">
+                        <div class="message ai-message">
+                            <p>Hello! I'm TECH Assistant. How can I help you today?</p>
+                        </div>
+                    </div>
+                    <div class="chat-input-container">
+                        <input type="text" id="user-input" placeholder="Type your message here..." aria-label="Type your message">
+                        <button class="input-button mic-button" id="mic-button" aria-label="Start voice input">
+                            <i class="fas fa-microphone"></i>
+                        </button>
+                        <button class="input-button webcam-button" id="webcam-button" aria-label="Open webcam demo">
+                            <i class="fas fa-video"></i>
+                        </button>
+                        <button class="input-button speak-button" id="speak-button" aria-label="Speak my text">
+                            <i class="fas fa-volume-up"></i>
+                        </button>
+                        <button class="input-button send-button" id="send-button" aria-label="Send message">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+                <!-- Sign Language Placeholder Demo -->
+                <div class="sign-demo">
+                    <div class="webcam-feed" aria-label="Webcam preview for sign language">
+                        <video id="webcam-video" autoplay playsinline muted></video>
+                    </div>
+                    <!-- Sign Recognition Result Display -->
+                    <div id="signResult" style="margin-top:10px; font-weight:bold; color:#38BDF8; text-align:center; padding:8px; background:rgba(56, 189, 248, 0.1); border-radius:8px;">
+                        Detected: –
+                    </div>
+                    <div class="sign-controls">
+                        <button class="sign-button" id="sign-start-button" aria-label="Start sign recognition">
+                            <i class="fas fa-sign-language"></i> Start Sign Recognition
+                        </button>
+                        <button class="sign-button stop" id="sign-stop-button" aria-label="Stop sign recognition">
+                            <i class="fas fa-times"></i> Stop
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impact Section -->
+        <section class="impact" id="impact">
+            <h2>Making a Difference</h2>
+            <div class="impact-cards">
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-deaf"></i>
+                    </div>
+                    <h3>For Deaf Users</h3>
+                    <p>Sign language recognition converts signs to text, enabling seamless digital communication.</p>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-volume-mute"></i>
+                    </div>
+                    <h3>For Mute Users</h3>
+                    <p>Text-to-voice conversion helps express thoughts through AI-generated natural speech.</p>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-icon">
+                        <i class="fas fa-low-vision"></i>
+                    </div>
+                    <h3>For Blind Users</h3>
+                    <p>Voice interaction provides an accessible way to navigate digital content without visual cues.</p>
+                </div>
+            </div>
+            <div class="impact-stats">
+                <div class="impact-stat">
+                    <h3>63M</h3>
+                    <p>people in India are hearing-impaired.</p>
+                </div>
+                <div class="impact-stat">
+                    <h3>200M+</h3>
+                    <p>disabled users globally can benefit from accessibility AI.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Future Roadmap Section -->
+        <section class="roadmap" id="roadmap">
+            <h2>Future Roadmap</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Multi-lingual Support</h3>
+                        <p>Expanding accessibility across language barriers with support for 50+ languages.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>WhatsApp Bot Integration</h3>
+                        <p>Bringing TECH Assistant to the world's most popular messaging platform.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Public Service Integration</h3>
+                        <p>Partnering with banks, hospitals, and educational institutions for wider impact.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Offline Version</h3>
+                        <p>Ensuring accessibility even without internet connectivity.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-links">
+                <a href="about.html">About</a>
+                <a href="#">GitHub</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="social-icons">
+                <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+            </div>
+            <p class="copyright">© 2023 TECH Assistant. All rights reserved.</p>
+        </footer>
+    </div>
+    
+    <!-- Scripts -->
+    <script src="func.js"></script>
+</body>
+</html>
