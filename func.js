@@ -381,8 +381,8 @@ document.addEventListener('DOMContentLoaded', function() {
                         window.innerWidth <= 768;
         
         const greetingMessage = isMobile 
-            ? 'Welcome to AURA. Press 4 times power button to start voice mode and for blind uder say _______ command for response.'
-            : 'Welcome to AURA. Press Control Shift V to start voice mode and for blind user say ________ command for response';
+            ? 'Welcome to AURA. Press 4 times power button to start voice mode and for blind uder say wakeup AURA command for response.'
+            : 'Welcome to AURA. Press Control Shift V to start voice mode and for blind user say wakeup AURA command for response';
             
         const greet = new SpeechSynthesisUtterance(greetingMessage);
         speechSynthesis.speak(greet);
